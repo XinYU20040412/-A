@@ -1,0 +1,7 @@
+numpy>=1.23
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+imageio>=2.31
+openpyxl>=3.1
